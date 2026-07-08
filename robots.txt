@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://n-s-w-roofing-ltd-sydney.pages.dev/sitemap.xml
